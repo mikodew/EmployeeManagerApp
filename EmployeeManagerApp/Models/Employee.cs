@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace EmployeeManagerApp.Models
 {
@@ -14,6 +15,7 @@ namespace EmployeeManagerApp.Models
         public string? Department { get; set; }
 
         [Range(1, 1000000)]
+        [Column(TypeName = "decimal(18,2)")]
         public decimal Salary { get; set; }
         public decimal CalculateAnnualBonus()
         {
